@@ -1,0 +1,2 @@
+# proyecto_ia_gen_2026_ajrs
+Este es un repo para el proyecto del Programa de IA Gen Aplicada
